@@ -1,0 +1,11 @@
+com\learning\notificationservice\event\OrderEventConsumer.class
+com\learning\notificationservice\event\ShipmentStatusUpdatedEvent.class
+com\learning\notificationservice\dto\NotificationResponse.class
+com\learning\notificationservice\event\ShipmentEventConsumer.class
+com\learning\notificationservice\NotificationServiceApplication.class
+com\learning\notificationservice\controller\NotificationController.class
+com\learning\notificationservice\event\OrderCreatedEvent.class
+com\learning\notificationservice\model\Notification$NotificationType.class
+com\learning\notificationservice\repository\NotificationRepository.class
+com\learning\notificationservice\model\Notification.class
+com\learning\notificationservice\service\NotificationService.class

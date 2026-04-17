@@ -1,0 +1,15 @@
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\AiServiceApplication.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\client\ShipmentClient.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\service\DashboardService.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\service\ChatService.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\controller\AiController.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\client\OrderClient.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\AnomalyResponse.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\ChatResponse.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\service\DeliveryPredictionService.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\ChatRequest.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\DeliveryPredictionResponse.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\OrderResponse.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\ShipmentResponse.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\dto\DashboardStatsResponse.java
+C:\Users\arvin\Desktop\Spring_ship\ai-service\src\main\java\com\learning\aiservice\service\AnomalyDetectionService.java

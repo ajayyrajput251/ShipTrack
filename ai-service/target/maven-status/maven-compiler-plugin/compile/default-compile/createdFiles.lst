@@ -1,0 +1,15 @@
+com\learning\aiservice\service\AnomalyDetectionService.class
+com\learning\aiservice\dto\OrderResponse.class
+com\learning\aiservice\dto\AnomalyResponse.class
+com\learning\aiservice\dto\DashboardStatsResponse.class
+com\learning\aiservice\service\ChatService.class
+com\learning\aiservice\service\DeliveryPredictionService.class
+com\learning\aiservice\dto\ChatRequest.class
+com\learning\aiservice\controller\AiController.class
+com\learning\aiservice\dto\DeliveryPredictionResponse.class
+com\learning\aiservice\client\ShipmentClient.class
+com\learning\aiservice\client\OrderClient.class
+com\learning\aiservice\dto\ChatResponse.class
+com\learning\aiservice\dto\ShipmentResponse.class
+com\learning\aiservice\AiServiceApplication.class
+com\learning\aiservice\service\DashboardService.class
