@@ -1,0 +1,14 @@
+/app/order-service/src/main/java/com/learning/orderservice/dto/ShipmentResponse.java
+/app/order-service/src/main/java/com/learning/orderservice/event/OrderCreatedEvent.java
+/app/order-service/src/main/java/com/learning/orderservice/service/OrderService.java
+/app/order-service/src/main/java/com/learning/orderservice/dto/OrderRequest.java
+/app/order-service/src/main/java/com/learning/orderservice/event/OrderEventProducer.java
+/app/order-service/src/main/java/com/learning/orderservice/event/ShipmentEventConsumer.java
+/app/order-service/src/main/java/com/learning/orderservice/client/ShipmentClient.java
+/app/order-service/src/main/java/com/learning/orderservice/model/Order.java
+/app/order-service/src/main/java/com/learning/orderservice/OrderServiceApplication.java
+/app/order-service/src/main/java/com/learning/orderservice/client/ShipmentClientFallback.java
+/app/order-service/src/main/java/com/learning/orderservice/controller/OrderController.java
+/app/order-service/src/main/java/com/learning/orderservice/event/ShipmentStatusUpdatedEvent.java
+/app/order-service/src/main/java/com/learning/orderservice/dto/OrderResponse.java
+/app/order-service/src/main/java/com/learning/orderservice/repository/OrderRepository.java

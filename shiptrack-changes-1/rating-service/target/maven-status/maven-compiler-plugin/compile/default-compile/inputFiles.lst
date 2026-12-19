@@ -1,0 +1,10 @@
+/app/rating-service/src/main/java/com/learning/ratingservice/dto/RatingRequest.java
+/app/rating-service/src/main/java/com/learning/ratingservice/dto/RatingStatsResponse.java
+/app/rating-service/src/main/java/com/learning/ratingservice/model/Rating.java
+/app/rating-service/src/main/java/com/learning/ratingservice/service/RatingService.java
+/app/rating-service/src/main/java/com/learning/ratingservice/event/ShipmentEventConsumer.java
+/app/rating-service/src/main/java/com/learning/ratingservice/controller/RatingController.java
+/app/rating-service/src/main/java/com/learning/ratingservice/repository/RatingRepository.java
+/app/rating-service/src/main/java/com/learning/ratingservice/dto/RatingResponse.java
+/app/rating-service/src/main/java/com/learning/ratingservice/RatingServiceApplication.java
+/app/rating-service/src/main/java/com/learning/ratingservice/event/ShipmentStatusUpdatedEvent.java

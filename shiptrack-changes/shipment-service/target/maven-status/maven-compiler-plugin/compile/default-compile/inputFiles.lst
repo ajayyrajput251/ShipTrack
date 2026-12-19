@@ -1,0 +1,11 @@
+/app/shipment-service/src/main/java/com/learning/shipmentservice/event/ShipmentStatusUpdatedEvent.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/ShipmentServiceApplication.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/dto/ShipmentRequest.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/event/OrderCreatedEvent.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/model/Shipment.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/controller/ShipmentController.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/service/ShipmentService.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/dto/ShipmentResponse.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/repository/ShipmentRepository.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/event/OrderEventConsumer.java
+/app/shipment-service/src/main/java/com/learning/shipmentservice/event/ShipmentEventProducer.java

@@ -1,0 +1,10 @@
+com/learning/ratingservice/dto/RatingResponse.class
+com/learning/ratingservice/model/Rating.class
+com/learning/ratingservice/event/ShipmentStatusUpdatedEvent.class
+com/learning/ratingservice/event/ShipmentEventConsumer.class
+com/learning/ratingservice/dto/RatingStatsResponse.class
+com/learning/ratingservice/RatingServiceApplication.class
+com/learning/ratingservice/repository/RatingRepository.class
+com/learning/ratingservice/controller/RatingController.class
+com/learning/ratingservice/dto/RatingRequest.class
+com/learning/ratingservice/service/RatingService.class
