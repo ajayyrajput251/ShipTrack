@@ -21,6 +21,18 @@ spring:
           uri: lb://shipment-service
           predicates:
             - Path=/api/shipments/**
+        - id: notification-service
+          uri: lb://notification-service
+          predicates:
+            - Path=/api/notifications/**
+        - id: ai-service
+          uri: lb://ai-service
+          predicates:
+            - Path=/api/ai/**
+        - id: rating-service
+          uri: lb://rating-service
+          predicates:
+            - Path=/api/ratings/**
 
 eureka:
   client:
