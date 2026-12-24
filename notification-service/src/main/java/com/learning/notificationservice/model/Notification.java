@@ -18,7 +18,10 @@ public class Notification {
     private NotificationType type;
 
     private String channel;
+
+    @Column(name = "is_read")
     private boolean read;
+
     private LocalDateTime createdAt;
 
     public enum NotificationType {
